@@ -1,0 +1,5 @@
+# DetailsViewModel
+
+``` swift
+struct DetailsViewModel 
+```
